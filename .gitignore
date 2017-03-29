@@ -8,3 +8,4 @@ dist
 /server/config/environment
 npm-debug.log
 coverage
+config.bat

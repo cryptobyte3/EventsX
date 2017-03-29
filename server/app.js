@@ -8,7 +8,10 @@ import express from 'express';
 import sqldb from './sqldb';
 import config from './config/environment';
 import http from 'http';
+import { createRequire } from 'module';
 
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 // Setup server
 var app = express();
